@@ -1,14 +1,5 @@
 ;ifandloop2: today we will learn while loops in assembly
 ;and how we can utilize them to their fullest extent.
-section .text
-global _start
-
-_start:
-mov rax, 0
-
-compare:
-cmp rax, 3 ;compare rax to 3 using every comparable aspect, 
-;such as <, >, ==, <==, and >==.
 
 ;SIGNED COMPARISONS
 ;jg <function> ;jump to <function> if greater than
@@ -26,6 +17,16 @@ cmp rax, 3 ;compare rax to 3 using every comparable aspect,
 ;je <function> ;jump to <function> if equal
 ;jz <function> ;jump to <function> if zero
 ;jnz <function> ;jump to <function> if not zero
+
+section .text
+global _start
+
+_start:
+mov rax, 0
+
+compare:
+cmp rax, 3 ;compare rax to 3 using every comparable aspect, 
+;such as <, >, ==, <==, and >==.
 
 jge exit
 
@@ -56,3 +57,5 @@ s1: dw "rax is 3"
 slen equ $ - s1 ;measure length of s1
 
 ;while(rax < 3){rax++;}
+;also functions as
+;for(i = 0; i < 3; i++)
