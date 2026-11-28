@@ -14,8 +14,24 @@ mov rax, 3
 cmp rax, 3 ;compare rax to 3 using every comparable aspect, 
 ;such as <, >, ==, <==, and >==.
 
-;je exit ;< jump to exit if equal to 3 (jump equal)
-jne exit ;jump to exit if not equal to 3 (jump not equal)
+;SIGNED COMPARISONS
+;jg <function> ;jump to <function> if greater than
+;jge <function> ;jump to <function> if greater than or equal to
+;jl <function>  ;jump to <function> if less than to 
+;jle <function> ;jump to <function> if less than or equal to 
+
+;UNSIGNED COMPARISONS
+;jb <function> ;jump to <function> if below 3
+;ja <function> ;jump to <function> if above 3
+;jae <function> ;jump to <function> if above or equal
+;jbe <function> ;jump to <function> if below or equal 
+
+;MISC COMPARISONS
+;je <function> ;jump to <function> if equal
+;jz <function> ;jump to <function> if zero
+;jnz <function> ;jump to <function> if not zero
+
+jne exit 
 
 ;logically, if rax is equal to three, it falls through and 
 ;moves onto "print". if it isnt equal, it jumps to "exit" and
