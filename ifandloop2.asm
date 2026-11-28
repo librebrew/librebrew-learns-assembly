@@ -12,6 +12,7 @@ cmp rax, 3 ;compare rax to 3 using every comparable aspect,
 
 ;je exit ;< jump to exit if equal to 3 (jump equal)
 ;jne exit ;jump to exit if not equal to 3 (jump not equal)
+;jl exit ; jump to exit if less than to 3 (jump less)
 ;jle exit ;jump to exit if less than or equal to (jump less equal)
 jge exit ;jump to exit if greater than or equal to (jump greater equal)
 
