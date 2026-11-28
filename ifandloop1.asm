@@ -1,18 +1,6 @@
 ;ifandloop1: today we will learn if statements and loops in assembly
 ;and how we can utilize them to their fullest extent.
-section .text
-global _start
 
-_start:
-mov rax, 3
-
-;if(rax == 3){prinf("rax is 3");}
-;if the condition is met, we fall to the next command.
-;what matters if it isnt met, and if it isnt, we skip to exit.
-
-
-cmp rax, 3 ;compare rax to 3 using every comparable aspect, 
-;such as <, >, ==, <==, and >==.
 
 ;SIGNED COMPARISONS
 ;jg <function> ;jump to <function> if greater than
@@ -30,6 +18,20 @@ cmp rax, 3 ;compare rax to 3 using every comparable aspect,
 ;je <function> ;jump to <function> if equal
 ;jz <function> ;jump to <function> if zero
 ;jnz <function> ;jump to <function> if not zero
+
+section .text
+global _start
+
+_start:
+mov rax, 3
+
+;if(rax == 3){prinf("rax is 3");}
+;if the condition is met, we fall to the next command.
+;what matters if it isnt met, and if it isnt, we skip to exit.
+
+
+cmp rax, 3 ;compare rax to 3 using every comparable aspect, 
+;such as <, >, ==, <==, and >==.
 
 jne exit 
 
