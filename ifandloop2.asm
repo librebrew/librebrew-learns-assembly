@@ -10,11 +10,24 @@ compare:
 cmp rax, 3 ;compare rax to 3 using every comparable aspect, 
 ;such as <, >, ==, <==, and >==.
 
-;je exit ;< jump to exit if equal to 3 (jump equal)
-;jne exit ;jump to exit if not equal to 3 (jump not equal)
-;jl exit ; jump to exit if less than to 3 (jump less)
-;jle exit ;jump to exit if less than or equal to (jump less equal)
-jge exit ;jump to exit if greater than or equal to (jump greater equal)
+;SIGNED COMPARISONS
+;jg <function> ;jump to <function> if greater than
+;jge <function> ;jump to <function> if greater than or equal to
+;jl <function>  ;jump to <function> if less than to 
+;jle <function> ;jump to <function> if less than or equal to 
+
+;UNSIGNED COMPARISONS
+;jb <function> ;jump to <function> if below 3
+;ja <function> ;jump to <function> if above 3
+;jae <function> ;jump to <function> if above or equal
+;jbe <function> ;jump to <function> if below or equal 
+
+;MISC COMPARISONS
+;je <function> ;jump to <function> if equal
+;jz <function> ;jump to <function> if zero
+;jnz <function> ;jump to <function> if not zero
+
+jge exit
 
 ;if greater than or equal to, jump to exit. if not, 
 ;fall through to the next lines and execute.
